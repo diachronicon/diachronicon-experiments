@@ -74,6 +74,8 @@ more data.
 
 [Prompt](experiments/manual-context/prompt.md)
 
+Concordances: [_в точку_](experiments/manual-context/v-tochku.csv), [_пруд пруди_](experiments/manual-context/prud-prudi.csv)
+
 | Construction | Claude Opus 4.6 ET                                                             | Claude Sonnet 4.6 ET                                                             | Gemini Pro 3.1                                                             | Kimi K2.5                                                             | GPT 5.4                                                             |
 | ------------ | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | _в точку_    | [report](experiments/manual-context/reports/v-tochku__claude-opus-4-6-et.md)   | [report](experiments/manual-context/reports/v-tochku__claude-sonnet-4-6-et.md)   | [report](experiments/manual-context/reports/v-tochku__gemini-pro-3-1.md)   | [report](experiments/manual-context/reports/v-tochku__kimi-k2-5.md)   | [report](experiments/manual-context/reports/v-tochku__gpt-5-4.md)   |
